@@ -1,0 +1,1 @@
+I flipped `enable_new_checkout` to 100% to fix the slow cart, and all 40,000 checkouts died on the spot — the flag did exactly what I told it to; production simply disagreed.
